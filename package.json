@@ -1,5 +1,30 @@
 {
-  "dependencies": {
-    "d3-array": "^3.2.4"
-  }
+  "name": "reactcake",
+  "version": "0.0.1",
+  "description": "ReactCake is an implementation of some central [Layercake](<>) concepts in React.",
+  "keywords": [
+    "react",
+    "layercake",
+    "d3"
+  ],
+  "homepage": "https://github.com/awesomephant/reactcake#readme",
+  "bugs": {
+    "url": "https://github.com/awesomephant/reactcake/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/awesomephant/reactcake.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {},
+  "workspaces": [
+    "site",
+    "lib"
+  ]
 }

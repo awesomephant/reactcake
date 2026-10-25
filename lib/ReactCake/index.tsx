@@ -2,7 +2,7 @@ import { useMemo, type CSSProperties, type ReactNode } from "react";
 import { extent } from "d3-array";
 
 import { useDimensions } from "../hooks/useDimensions";
-import type { Padding, ScaleLike } from "./types";
+import type { Padding, ScaleLike } from "../types";
 import Context from "./context";
 
 interface ReactCakeProps {

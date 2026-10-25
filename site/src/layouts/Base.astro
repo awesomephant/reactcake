@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="generator" content={Astro.generator} />
+		<title>reactcake</title>
+	</head>
+	<body>
+	<main class="content">
+		<slot />
+	</main>
+	</body>
+</html>
+
+<style is:global>
+  * {
+    box-sizing: border-box;
+  }
+
+	body {
+		margin: 0;
+		width: 100%;
+		padding: 2rem 0;
+		font-family: sans-serif;
+	}
+
+	.content {
+	  max-width: 40rem;
+	  line-height: 1.4;
+	  margin: 0 auto;
+	}
+
+	p, li {
+	  letter-spacing: .002em;
+	}
+
+	.astro-code {
+	  border-top: 1px solid lightgray;
+	  border-bottom: 1px solid lightgray;
+		padding: 1em 0;
+		line-height: 1.15;
+		font-family: "MD IO", monospace;
+	}
+</style>
