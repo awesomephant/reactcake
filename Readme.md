@@ -1,6 +1,6 @@
 # ReactCake
 
-A headless chart framework for React inspired by [Layercake](https://layercake.graphics/). See [documentation](http://reactcake.maxkohler.com/) for usage and motivation.
+A headless chart framework for React inspired by [Layercake](https://layercake.graphics/). See [documentation](https://reactcake.maxkohler.com/) for usage and motivation.
 
 [![release](https://github.com/awesomephant/reactcake/actions/workflows/release.yml/badge.svg)](https://github.com/awesomephant/reactcake/actions/workflows/release.yml)
 
