@@ -21,7 +21,7 @@ jobs:
 
   release:
     name: release
-    runs-on: ubuntu-slin
+    runs-on: ubuntu-slim
     needs: verify
     permissions:
       contents: write
