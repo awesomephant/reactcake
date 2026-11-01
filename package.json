@@ -1,5 +1,5 @@
 {
-  "name": "reactcake",
+  "name": "@awesomephant/reactcake",
   "version": "0.0.1",
   "description": "A headless chart framework for React inspired by Layercake",
   "keywords": [
@@ -27,7 +27,7 @@
     "build:ts": "esbuild lib/index.ts --outdir=./dist --bundle",
     "build:min": "esbuild lib/index.ts --outdir=./dist --entry-names=[dir]/[name].min --bundle --minify",
     "build:types": "tsc",
-    "build:lib": "run-p 'build:ts' 'build:min' 'build:types'",
+    "build:lib": "run-p 'build:ts' 'build:min'",
     "build:demo": "esbuild src/index.ts src/index.html --loader:.html=copy --outdir=./_site --minify"
   },
   "devDependencies": {
