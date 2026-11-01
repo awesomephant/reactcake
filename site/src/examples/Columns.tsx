@@ -1,4 +1,4 @@
-import {  useReactCake } from '../../../lib/';
+import {  useReactCake } from '../../../lib';
 
 export default function Columns() {
   const { data, x, xGet, yGet, xScale } = useReactCake();
@@ -20,7 +20,8 @@ export default function Columns() {
         y={100 - valueY}
         width={colWidth}
         height={valueY}
-        fill="#196c9e"
+        stroke="#196c9e"
+        fill="none"
       />
       })}
     </g>

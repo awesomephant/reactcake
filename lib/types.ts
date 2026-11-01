@@ -1,3 +1,5 @@
+import { type ReactNode } from "react";
+
 export type DatumValue = number | Date | string;
 export type TickFormatter<TValue = DatumValue> = (value: TValue) => ReactNode;
 

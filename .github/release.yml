@@ -1,0 +1,44 @@
+name: release
+on:
+  push:
+    branches:
+      - main
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: lib
+
+jobs:
+  verify:
+    name: verify
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0
+      - run: npm ci
+      - run: npm audit signatures
+      - run: npm run test
+
+  release:
+    name: release
+    runs-on: ubuntu-slin
+    needs: verify
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0
+      - run: npm ci
+      - run: npm audit signatures
+      - run: npx semantic-release --dry-run
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

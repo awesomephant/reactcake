@@ -42,3 +42,7 @@ ReactCake provides utility components that provide useful context for drawing da
 
 - Layercake uses Svelte, ReactCake uses React
 - ReactCake has fewer features
+
+## Notes
+
+- Anything you draw past the edges shows up in the padding, the way it does on the other layouts. (https://layercake.graphics/guide#canvas)
