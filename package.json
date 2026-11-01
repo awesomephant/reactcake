@@ -1,7 +1,7 @@
 {
   "name": "reactcake",
   "version": "0.0.1",
-  "description": "ReactCake is an implementation of some central [Layercake](<>) concepts in React.",
+  "description": "It's Layercake, but in React!",
   "keywords": [
     "react",
     "layercake",

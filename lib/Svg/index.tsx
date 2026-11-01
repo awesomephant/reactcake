@@ -1,5 +1,5 @@
-import { ReactNode, useContext } from "react";
-import Context from "../ReactCake/context";
+import { type ReactNode } from "react";
+import { useReactCake } from "../ReactCake";
 
 interface SvgProps {
   overflow?: "visible" | "hidden";
@@ -7,14 +7,14 @@ interface SvgProps {
 }
 
 const Svg = ({ children, overflow = "hidden" }: SvgProps) => {
-  const { padding, width, height } = useContext(Context);
+  const { padding, width, height } = useReactCake();
   return (
     <svg
-      className="ig-svg-chart__svg"
+      className="reactcake-svg"
       preserveAspectRatio="none"
       height="100%"
       width="100%"
-      viewBox={`0 0 ${width} ${height}`}
+      viewBox={`0 0 100 100`}
       style={{
         position: "absolute",
         top: 0,

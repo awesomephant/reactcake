@@ -10,15 +10,17 @@ import { ReactCake, Html, Svg } from "reactcake";
 // Chart components live in your project
 import { xScale, yScale, Bars } from "./lib";
 
-const data = [{}];
+const data = [
+  { x: 0, y: 1 },
+  { x: 1, y: 2 },
+  { x: 2, y: 3 },
+];
 
-const xKey = "date";
-const yKey = "value";
-const xScale = scaleTime();
+const xScale = scaleLinear();
 const xScale = scaleLinear();
 
 return (
-  <ReactCake data={data} xScale={xScale} yScale={yScale} x={xKey} y={yKey}>
+  <ReactCake data={data} xScale={xScale} yScale={yScale} x="x" y="y">
     <Html>
       <AxisX></AxisX>
       <AxisY></AxisY>

@@ -1,6 +1,5 @@
-import Html from "./Html";
+import Html from "./Html/index.tsx";
 import Svg from "./Svg";
-import ReactCake from "./ReactCake";
-import Context from "./ReactCake/context.ts";
+import { ReactCake , useReactCake} from "./ReactCake";
 
-export { Context, ReactCake, Html, Svg };
+export {ReactCake, useReactCake, Html, Svg};

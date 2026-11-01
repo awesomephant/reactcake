@@ -18,19 +18,20 @@ export interface ScaleLike<T = DatumValue> {
   invert?: (d: number) => ScaleLike;
 }
 
+type Accessor = (x: DatumValue) => number
+
 export interface ContextValue {
   width: number;
   height: number;
   xScale: ScaleLike;
   yScale: ScaleLike;
   zScale?: ScaleLike;
-  x: string;
-  x2: string;
-  y: string;
+  x: Accessor;
+  x2: Accessor;
+  y: Accessor;
   data: unknown[];
   xGet?: (d: unknown) => number;
   yGet?: (d: unknown) => number;
   zGet?: (d: unknown) => number | string;
   padding: Padding;
-  backgroundColor: string;
 }

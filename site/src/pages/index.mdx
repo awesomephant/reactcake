@@ -1,10 +1,18 @@
 ---
 layout: "../layouts/Base.astro"
----
 
-# ReactCake
+---
+import Example from "../components/Example.tsx"
+import ColumnChart from "../examples/ColumnChart.tsx"
+
+
+# 🍰 ReactCake
 
 ReactCake is an implementation of some central [Layercake](https://layercake.graphics/) concepts in React.
+
+<div style={{height: "10rem", width: "20rem", margin: "1rem 0"}}>
+<ColumnChart></ColumnChart>
+</div>
 
 ## Installation
 
@@ -16,7 +24,11 @@ import { ReactCake, Html, Svg } from "reactcake";
 // Chart components live in your project
 import { xScale, yScale, Bars } from "./lib";
 
-const data = [{}];
+const data = [
+  {year: 2024, value: 32},
+  {year: 2025, value: 15},
+  {year: 2026, value: 52}
+];
 
 const xKey = "date";
 const yKey = "value";
@@ -24,13 +36,13 @@ const xScale = scaleTime();
 const xScale = scaleLinear();
 
 return (
-  <ReactCake data={data} xScale={xScale} yScale={yScale} x={xKey} y={yKey}>
+  <ReactCake data={data} x="year" y="value" xScale={xScale} yScale={yScale}>
     <Html>
-      <AxisX></AxisX>
-      <AxisY></AxisY>
+      <AxisX />
+      <AxisY />
     </Html>
     <Svg>
-      <Bars></Bars>
+      <Bars/>
     </Svg>
   </ReactCake>
 );

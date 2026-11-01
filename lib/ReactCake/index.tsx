@@ -1,9 +1,13 @@
-import { useMemo, type CSSProperties, type ReactNode } from "react";
+import { useContext, type CSSProperties, type ReactNode } from "react";
 import { extent } from "d3-array";
 
 import { useDimensions } from "../hooks/useDimensions";
-import type { Padding, ScaleLike } from "../types";
-import Context from "./context";
+import type { DatumValue, Padding, ScaleLike } from "../types";
+
+import { createContext } from "react";
+import { type ContextValue } from "../types";
+
+const ReactCakeContext = createContext<ContextValue>(null);
 
 interface ReactCakeProps {
   x?: string | ((d: unknown, i: number) => Datum);
@@ -13,14 +17,16 @@ interface ReactCakeProps {
   flatData?: unknown[];
   padding?: Padding;
   xScale?: ScaleLike;
+  yDomain?: [DatumValue | null, DatumValue | null]
   yScale?: ScaleLike;
   zScale?: ScaleLike;
   style?: CSSProperties;
+  percentRange?: boolean;
   children?: ReactNode;
 }
 
 const ReactCake = ({
-  data,
+  data = [],
   flatData,
   x,
   x2,
@@ -37,6 +43,7 @@ const ReactCake = ({
   zScale,
   padding = { left: 0, right: 0, top: 0, bottom: 0 },
   children,
+  percentRange = false,
   style,
 }: ReactCakeProps) => {
   const {
@@ -52,9 +59,9 @@ const ReactCake = ({
   const _y = typeof y === "string" ? (d) => d[y] : y;
   const _z = typeof y === "string" ? (d) => d[z] : z;
 
-  const xIsBandscale = typeof xScale.bandwidth === "function";
-  const yIsBandscale = typeof yScale.bandwidth === "function";
-  const zIsBandscale = typeof zScale.bandwidth === "function";
+  const xIsBandscale = xScale && typeof xScale.bandwidth === "function";
+  const yIsBandscale = yScale && typeof yScale.bandwidth === "function";
+  const zIsBandscale = zScale && typeof zScale.bandwidth === "function";
 
   const width = Math.max(0, containerWidth - _padding.left - _padding.right);
   const height = Math.max(0, containerHeight - _padding.top - _padding.bottom);
@@ -71,16 +78,16 @@ const ReactCake = ({
     ? Array.from(new Set(data.map((d) => _z(d))))
     : extent(flatData || data, _z);
 
-  const _xScale = xScale?.range([0, width]).domain(xDomain || extentX);
+  const _xScale = xScale?.range([0, percentRange ? 100 :  width]).domain(xDomain || extentX);
 
   const _yScale = yScale
-    ?.range([0, height - _padding.bottom - _padding.top])
-    .domain(extentY);
+    ?.range([0, percentRange ? 100 : height])
+    .domain([yDomain[0] !== null ? yDomain[0] : extentY[0], yDomain[1] !== null ? yDomain[1] : extentY[1]]);
+
 
   const _zScale = zScale?.range(zRange).domain(zDomain || extentZ);
 
-  const context = useMemo(() => {
-    return {
+  const context =  {
       data: data,
       x: _x,
       x2: _x2,
@@ -88,7 +95,7 @@ const ReactCake = ({
       z: _z,
       xScale: _xScale,
       yScale: _yScale,
-      zScale: zScale,
+      zScale: _zScale,
       xGet: (d: unknown) => _xScale(_x(d)),
       yGet: (d: unknown) => _yScale(_y(d)),
       zGet: (d: unknown) => _zScale(_z(d)),
@@ -98,22 +105,9 @@ const ReactCake = ({
       containerHeight: containerHeight || 0,
       padding: _padding,
       viewBox: [0, 0, width, height],
-    };
-  }, [
-    _xScale,
-    _yScale,
-    containerHeight,
-    containerWidth,
-    data,
-    height,
-    padding,
-    x,
-    x2,
-    y,
-    z,
-    width,
-    zScale,
-  ]);
+  };
+
+  console.log(data)
 
   return (
     <div
@@ -125,9 +119,19 @@ const ReactCake = ({
         height: "100%",
       }}
     >
-      <Context.Provider value={context}>{children}</Context.Provider>
+      <ReactCakeContext.Provider value={context}>
+        {children}
+      </ReactCakeContext.Provider>
     </div>
   );
 };
 
-export default ReactCake;
+function useReactCake() {
+  const context = useContext(ReactCakeContext);
+  if (!context) {
+    throw new Error("Must be used inside ReactCake");
+  }
+  return context;
+}
+
+export { ReactCake , useReactCake};
