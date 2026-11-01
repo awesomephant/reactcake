@@ -17,6 +17,8 @@
 <style is:global>
   * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
   }
 
 	body {
@@ -36,11 +38,31 @@
 	  letter-spacing: .002em;
 	}
 
+	h2 {
+	  margin-top: 2rem;
+	  margin-bottom: .25rem;
+	}
+	h3 {
+	  margin-top: 1rem;
+	  margin-bottom: .25rem;
+	}
+
+	p, ul, ol {
+	  margin-bottom: 1rem;
+	}
+
+	ul, ol {
+	  margin-left: 1em;
+	}
+
+
 	.astro-code {
 	  border-top: 1px solid lightgray;
 	  border-bottom: 1px solid lightgray;
+	  margin: 1rem 0;
 		padding: 1em 0;
-		line-height: 1.15;
-		font-family: "MD IO", monospace;
+		line-height: 1.25;
+		font-family: monospace;
 	}
+
 </style>

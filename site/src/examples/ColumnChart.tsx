@@ -1,4 +1,4 @@
-import { ReactCake, Svg, Html } from "../../../lib";
+import { ReactCake, ScaledSvg, Html } from "../../../lib";
 import Columns from "../components/Columns";
 import { scaleLinear, scaleBand } from "d3-scale"
 
@@ -14,10 +14,10 @@ const xScale = scaleBand().paddingInner(.05)
 
 export default function ColumnChart() {
   return (
-  <ReactCake data={data} x="year" y="value" yScale={scaleLinear()} xScale={xScale} percentRange={true} yDomain={[0, null]}>
-    <Svg>
+    <ReactCake data={data} x="year" y="value" yScale={scaleLinear()} xScale={xScale} percentRange={true} yDomain={[0, null]} padding={{ top: 10, left: 10, right: 10, bottom: 10 }}>
+    <ScaledSvg>
       <Columns/>
-      </Svg>
+      </ScaledSvg>
       <Html>
 
       </Html>

@@ -63,8 +63,8 @@ const ReactCake = ({
   const yIsBandscale = yScale && typeof yScale.bandwidth === "function";
   const zIsBandscale = zScale && typeof zScale.bandwidth === "function";
 
-  const width = Math.max(0, containerWidth - _padding.left - _padding.right);
-  const height = Math.max(0, containerHeight - _padding.top - _padding.bottom);
+  const width = Math.max(0, percentRange ? 100 : containerWidth - _padding.left - _padding.right);
+  const height = Math.max(0, percentRange ? 100 : containerHeight - _padding.top - _padding.bottom);
 
   const extentX = xIsBandscale
     ? Array.from(new Set(data.map((d) => _x(d))))
@@ -78,10 +78,10 @@ const ReactCake = ({
     ? Array.from(new Set(data.map((d) => _z(d))))
     : extent(flatData || data, _z);
 
-  const _xScale = xScale?.range([0, percentRange ? 100 :  width]).domain(xDomain || extentX);
+  const _xScale = xScale?.range([0, width]).domain(xDomain || extentX);
 
   const _yScale = yScale
-    ?.range([0, percentRange ? 100 : height])
+    ?.range([0, height])
     .domain([yDomain[0] !== null ? yDomain[0] : extentY[0], yDomain[1] !== null ? yDomain[1] : extentY[1]]);
 
 
@@ -106,8 +106,6 @@ const ReactCake = ({
       padding: _padding,
       viewBox: [0, 0, width, height],
   };
-
-  console.log(data)
 
   return (
     <div

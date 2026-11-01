@@ -36,6 +36,8 @@ return (
 
 ReactCake provides utility components that provide useful context for drawing data-driven charts, like a coordinate system, data extents and shared margins. Components that draw actual chart elements, like bars and lines, live in your project (or maybe a local component library); ReactCake is completely agnostic to what you render with it.
 
+## Similarities to Layercake
+
 ## Differences to Layercake
 
 - Layercake uses Svelte, ReactCake uses React

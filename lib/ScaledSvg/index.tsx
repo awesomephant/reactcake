@@ -7,25 +7,24 @@ interface SvgProps {
 }
 
 const Svg = ({ children, overflow = "hidden" }: SvgProps) => {
-  const { padding, width, height } = useReactCake();
+  const { padding } = useReactCake();
   return (
     <svg
       className="reactcake-svg"
       preserveAspectRatio="none"
-      height="100%"
-      width="100%"
-      viewBox={`0 0 ${width} ${height}`}
+      height={`calc(100% - ${padding.top}px - ${padding.bottom}px`}
+      width={ `calc(100% - ${padding.left}px - ${padding.right}px`}
+      viewBox="0 0 100 100"
       style={{
         position: "absolute",
-        top: 0,
-        left: 0,
-        bottom: 0,
-        right: 0,
+        top: `${padding.top}px`,
+        left: `${padding.left}px`,
         overflow: overflow,
       }}
     >
-      <g transform={`translate(${padding.left} ${padding.top})`}>{children}</g>
+      {children}
     </svg>
+
   );
 };
 

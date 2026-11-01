@@ -7,7 +7,7 @@ interface SvgProps {
 }
 
 const Svg = ({ children, overflow = "hidden" }: SvgProps) => {
-  const { padding, width, height } = useReactCake();
+  const { padding } = useReactCake();
   return (
     <svg
       className="reactcake-svg"

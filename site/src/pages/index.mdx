@@ -2,24 +2,29 @@
 layout: "../layouts/Base.astro"
 
 ---
-import Example from "../components/Example.tsx"
+import Example from "../components/Example.astro"
 import ColumnChart from "../examples/ColumnChart.tsx"
 
 
-# 🍰 ReactCake
+# ReactCake
 
-ReactCake is an implementation of some central [Layercake](https://layercake.graphics/) concepts in React.
+A headless chart framework for React inspired by [Layercake](https://layercake.graphics/).
 
-<div style={{height: "10rem", width: "20rem", margin: "1rem 0"}}>
-<ColumnChart></ColumnChart>
-</div>
+<Example height="12rem" width="20rem">
+  <ColumnChart></ColumnChart>
+</Example>
 
 ## Installation
+
+```bash
+npm install --save reactcake
+```
 
 ## Usage
 
 ```tsx
 import { ReactCake, Html, Svg } from "reactcake";
+import { scaleLinear, scaleBand } from "d3-scale"
 
 // Chart components live in your project
 import { xScale, yScale, Bars } from "./lib";
@@ -33,7 +38,7 @@ const data = [
 const xKey = "date";
 const yKey = "value";
 const xScale = scaleTime();
-const xScale = scaleLinear();
+const xScale = scaleBand();
 
 return (
   <ReactCake data={data} x="year" y="value" xScale={xScale} yScale={yScale}>
@@ -52,11 +57,12 @@ return (
 
 ReactCake provides utility components that provide useful context for drawing data-driven charts, like a coordinate system, data extents and shared margins. Components that draw actual chart elements, like bars and lines, live in your project (or maybe a local component library); ReactCake is completely agnostic to what you render with it.
 
-### Relationship to Layercake
+### Differences to Layercake
 
 - Layercake uses Svelte, ReactCake uses React
 - ReactCake has fewer features
-- This project is not affiliated with Layercake
+
+This project is not affiliated with Layercake.
 
 ### Prior work
 
