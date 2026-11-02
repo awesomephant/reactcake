@@ -1,0 +1,47 @@
+.ordinal-key {
+  display: flex;
+  flex-flow: column;
+  color: var(--o3-color-palette-black-80);
+  font-family: var(--o3-font-family-metric);
+  gap: 0.5em;
+  background: var(--o3-color-palette-paper);
+  box-shadow: 0 0 10px 10px var(--o3-color-palette-paper);
+
+  * {
+    margin: 0;
+    padding: 0;
+  }
+
+  .key-item {
+    display: flex;
+    gap: 0.1em;
+    align-items: center;
+  }
+
+  .chip {
+    display: inline-flex;
+    position: relative;
+    width: 12px;
+    height: 12px;
+  }
+
+  .chip__circle {
+    border-radius: 50%;
+  }
+
+  .chip__line:after {
+    content: "";
+    position: absolute;
+    border-width: 3px;
+    width: 14px;
+    transform: rotate(-45deg);
+    transform-origin: 14px 5px;
+  }
+
+  .name {
+    display: inline-block;
+    font-size: var(--o3-font-size-negative-2);
+    margin-left: 0.2em;
+    line-height: 1;
+  }
+}

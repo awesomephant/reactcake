@@ -19,7 +19,7 @@ export default function Columns() {
             width={colWidth}
             height={valueY}
             stroke="var(--blue-50)"
-            fill="var(--blue-10)"
+            fill="none"
           />
         );
       })}
