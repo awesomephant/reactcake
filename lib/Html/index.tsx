@@ -1,21 +1,22 @@
 import { type ReactNode } from "react";
+import { useReactCake } from "../ReactCake";
 
 interface HtmlProps {
   children?: ReactNode;
 }
 
 const Html = ({ children }: HtmlProps) => {
+  const { padding } = useReactCake();
+
   return (
     <div
       className="reactcake-html"
       style={{
         position: "absolute",
-        height: "100%",
-        width: "100%",
-        top: 0,
-        left: 0,
-        right: 0,
-        bottom: 0,
+        top: padding.top,
+        left: padding.left,
+        right: padding.right,
+        bottom: padding.bottom,
       }}
     >
       {children}
