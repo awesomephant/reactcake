@@ -62,7 +62,7 @@ const AxisX = ({
             height: `${tickLength}px`,
           }}
         >
-          <span className={styles.tick_mark}></span>
+          <span style={{ height: `${tickLength}px` }} className={styles.tick__mark}></span>
           <span
             className={styles.tick__text}
             style={{

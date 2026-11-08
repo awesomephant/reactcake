@@ -6,7 +6,12 @@
 
 .tick {
   position: absolute;
+}
+
+.tick__mark {
   border-left: 1px solid var(--blue-50);
+  position: absolute;
+  transform: translateX(-50%);
 }
 
 .gridline {

@@ -1,0 +1,37 @@
+.astro-code {
+    --astro-code-background: hsl(51, 62.5%, 93.7%);
+    --astro-code-token-comment: #666;
+	  margin: 1em 0;
+		margin-top: .5em;
+		padding: .5em;
+		font-size: 12px;
+		line-height: 1.25;
+		font-family: monospace;
+	}
+
+
+pre.astro-code .indent {
+  display: inline-block;
+  position: relative;
+  left: var(--indent-offset);
+}
+
+pre.astro-code .indent:empty {
+  height: 1lh;
+  vertical-align: bottom;
+}
+
+pre.astro-code .indent::before {
+  content: '';
+  position: absolute;
+  opacity: 0.5;
+  width: 1px;
+  height: 100%;
+  background-color: red;
+}
+
+pre.astro-code .line-number {
+  user-select: none;
+  color: #666;
+  margin-right: 2ch;
+}

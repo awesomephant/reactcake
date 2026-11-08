@@ -1,3 +1,7 @@
+---
+import "./code.css"
+---
+
 <!doctype html>
 <html lang="en">
 	<head>
@@ -24,12 +28,13 @@
 	body {
 		margin: 0;
 		width: 100%;
-		padding: 2rem 0;
-		font-family: sans-serif;
-		--blue-70: hsl(212, 70%, 26%);
-		--blue-50: hsl(212, 70%, 36%);
-		--blue-30: hsl(212, 50%, 76%);
-		--blue-10: hsl(212, 40%, 97%);
+		padding: .5rem;
+		font-family: Georgia, 'Times New Roman', Times, serif;
+		--blue-70: hsl(220, 0%, 20%);
+		--blue-50: hsl(220, 0%, 36%);
+		--blue-30: hsl(220, 0%, 76%);
+		--blue-20: hsl(220, 0%, 92%);
+		--blue-10: hsl(220, 0%, 97%);
 		--ms--1: .8rem
 	}
 
@@ -38,17 +43,23 @@
 	}
 
 	.content {
+	  border: 1px solid var(--blue-70);
 	  max-width: 40rem;
 	  line-height: 1.4;
-	  margin: 0 auto;
+		padding: 1rem;
+		border-right: 1px solid var(--blue-70);
 	}
 
 	p, li {
 	  letter-spacing: .002em;
 	}
 
+	h1 {
+	  font-weight: 900;
+	}
+
 	h2 {
-	  margin-top: 2rem;
+	  margin-top: 1rem;
 	  margin-bottom: .25rem;
 	}
 	h3 {
@@ -59,21 +70,13 @@
 
 	p, ul, ol {
 	  margin-bottom: 1rem;
+		&:last-child {
+			margin-bottom: 0;
+		}
 	}
 
 	ul, ol {
 	  margin-left: 1em;
-	}
-
-
-	.astro-code {
-	  border-top: 1px solid lightgray;
-	  border-bottom: 1px solid lightgray;
-	  margin: 1em 0;
-		margin-top: .5em;
-		padding: 1em 0;
-		line-height: 1.25;
-		font-family: monospace;
 	}
 
 </style>

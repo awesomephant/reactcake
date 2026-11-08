@@ -1,9 +1,10 @@
 import { ReactCake, ScaledSvg, Html } from "../../../lib";
-import AxisX from "./AxisX/index";
+import AxisX from "./AxisX/AxisX";
 import AxisY from "./AxisY";
 import Columns from "./Columns";
 import { scaleLinear, scaleBand } from "d3-scale";
 import { max } from "d3-array";
+import DebugPadding from "./DebugPadding";
 
 const data = [
   { year: 2021, value: 18 },
@@ -29,7 +30,8 @@ export default function ColumnChart() {
       yDomain={[0, max(data, (d) => d[yKey]) + 5]}
       padding={{ top: 10, left: 35, right: 10, bottom: 30 }}
     >
-      <Html>
+      <Html overflow="visible">
+        <DebugPadding />
         <AxisX grid ticks />
         <AxisY grid ticks={3} />
       </Html>
