@@ -39,5 +39,8 @@ export interface ContextValue {
 }
 
 export interface LayoutProps {
-  overflow?: "hidden" | "visible"
+  overflow?: "hidden" | "visible",
+  label?: string;
+  labelledBy?: string;
+  describedBy?: string;
 }

@@ -3,16 +3,27 @@ import { useReactCake } from "../ReactCake";
 import { LayoutProps } from "../types";
 
 interface SvgProps extends LayoutProps {
+  title?: string;
   children?: ReactNode;
 }
 
-const ScaledSvg = ({ children, overflow = "visible" }: SvgProps) => {
+const ScaledSvg = ({
+  children,
+  label,
+  labelledBy,
+  describedBy,
+  title,
+  overflow = "visible",
+}: SvgProps) => {
   const { padding } = useReactCake();
   return (
     <>
       <style>{`svg * { vector-effect: non-scaling-stroke;}`}</style>
       <svg
         className="reactcake-svg"
+        aria-label={labelledBy}
+        aria-describedby={describedBy}
+        role={label ? "figure" : "none"}
         preserveAspectRatio="none"
         height={`calc(100% - ${padding.top}px - ${padding.bottom}px`}
         width={`calc(100% - ${padding.left}px - ${padding.right}px`}
@@ -24,6 +35,7 @@ const ScaledSvg = ({ children, overflow = "visible" }: SvgProps) => {
           overflow: overflow,
         }}
       >
+        {title && <title>{title}</title>}
         {children}
       </svg>
     </>

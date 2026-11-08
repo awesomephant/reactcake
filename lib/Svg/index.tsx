@@ -3,10 +3,11 @@ import { useReactCake } from "../ReactCake";
 import { LayoutProps } from "../types";
 
 interface SvgProps extends LayoutProps {
+  title?: string;
   children?: ReactNode;
 }
 
-const Svg = ({ children, overflow = "hidden" }: SvgProps) => {
+const Svg = ({ children, title, overflow = "hidden" }: SvgProps) => {
   const { padding } = useReactCake();
   return (
     <svg
@@ -24,6 +25,7 @@ const Svg = ({ children, overflow = "hidden" }: SvgProps) => {
         overflow: overflow,
       }}
     >
+      {title && <title>{title}</title>}
       <g transform={`translate(${padding.left} ${padding.top})`}>{children}</g>
     </svg>
   );
