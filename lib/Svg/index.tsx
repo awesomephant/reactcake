@@ -1,8 +1,8 @@
 import { type ReactNode } from "react";
 import { useReactCake } from "../ReactCake";
+import { LayoutProps } from "../types";
 
-interface SvgProps {
-  overflow?: "visible" | "hidden";
+interface SvgProps extends LayoutProps {
   children?: ReactNode;
 }
 

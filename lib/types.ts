@@ -37,3 +37,7 @@ export interface ContextValue {
   zGet?: (d: unknown) => number | string;
   padding: Padding;
 }
+
+export interface LayoutProps {
+  overflow?: "hidden" | "visible"
+}
