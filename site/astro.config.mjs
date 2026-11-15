@@ -1,9 +1,5 @@
 // @ts-check
 import { defineConfig, fontProviders } from "astro/config";
-import {
-  transformerRenderIndentGuides,
-  transformerRenderLineNumber,
-} from "@shikijs/transformers";
 
 import mdx from "@astrojs/mdx";
 

@@ -1,6 +1,5 @@
 import { useContext } from "react";
-import { Context } from "../ReactCake/";
-import { type ContextValue } from "../ReactCake/types";
+import { useReactCake } from "../../../../lib";
 
 interface OrdinalKeyProps {
   shape?: "square" | "circle" | "line";
@@ -21,7 +20,7 @@ export default function OrdinalKey({
   format,
   capitalise = true,
 }: OrdinalKeyProps) {
-  const { zDomain, zScale } = useContext<ContextValue>(Context);
+  const { zDomain, zScale } = useReactCake();
 
   function displayName(val: string | number): string {
     if (format) {

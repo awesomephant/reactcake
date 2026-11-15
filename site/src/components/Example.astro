@@ -1,11 +1,9 @@
 ---
-
-const {height, width = "100%"} = Astro.props
-
+const { height, width = "100%" } = Astro.props;
 ---
 
-<div class="container" style={{height, width}}>
-  <slot/>
+<div class="container" style={{ height, width }}>
+  <slot />
 </div>
 
 <style>
