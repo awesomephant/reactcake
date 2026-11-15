@@ -1,8 +1,8 @@
 ## Background
 
-ReactCake provides useful context for drawing data-driven charts, like a coordinate system, data extents and shared margins. Components that draw actual chart elements, like bars and lines, live in your project (or maybe a local component library), ReactCake is completely agnostic to what you render with it.
+ReactCake provides useful context for drawing data-driven charts, like a shared coordinate system, data extents and margins. Components that draw actual chart elements, like bars and lines, live in your project or your own component library; ReactCake is completely agnostic to what you render with it.
 
-It provides sensible defaults and infers as much information as possible from your data, but also exposes fine-grained props to configure things yourself. It's primary use case are custom news graphics.
+It provides sensible defaults and infers as much information as possible from your data, but also exposes fine-grained props to configure things yourself. Its primary use case are custom news graphics.
 
 ReactCake is built on [D3](https://d3js.org/what-is-d3).
 
