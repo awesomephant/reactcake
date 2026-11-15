@@ -16,12 +16,12 @@ import { xScale, yScale, Bars } from "./lib";
 const data = [
   {year: 2024, value: 32},
   {year: 2025, value: 15},
- {year: 2026, value: 52}
+  {year: 2026, value: 52}
 ];
 
 // Use any d3 scale
-const xScale = scaleTime();
 const xScale = scaleBand();
+const yScale = scaleLinear();
 
 // Build charts declaratively
 return (
