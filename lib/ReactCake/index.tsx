@@ -9,7 +9,7 @@ const ReactCakeContext = createContext<ContextValue>(null);
 type RangeLike = [number, number];
 
 interface ReactCakeProps {
-  data: unknown[];
+  data: object[];
   /**
    * x accs comment
    */
@@ -17,7 +17,7 @@ interface ReactCakeProps {
   x2?: Accessor;
   y?: Accessor;
   z?: Accessor;
-  flatData?: unknown[];
+  flatData?: object[];
   padding?: Padding;
   xScale?: ScaleLike;
   xRange?: RangeLike;
