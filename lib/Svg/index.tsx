@@ -7,7 +7,7 @@ interface SvgProps extends LayoutProps {
   children?: ReactNode;
 }
 
-const Svg = ({ children, title, overflow = "hidden" }: SvgProps) => {
+const Svg = ({ children, title, overflow = "hidden", zIndex }: SvgProps) => {
   const { padding } = useReactCake();
   return (
     <svg
@@ -23,6 +23,7 @@ const Svg = ({ children, title, overflow = "hidden" }: SvgProps) => {
         bottom: 0,
         right: 0,
         overflow: overflow,
+        zIndex,
       }}
     >
       {title && <title>{title}</title>}

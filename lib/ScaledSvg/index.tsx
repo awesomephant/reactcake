@@ -14,6 +14,7 @@ const ScaledSvg = ({
   describedBy,
   title,
   overflow = "visible",
+  zIndex,
 }: ScaledSvgProps) => {
   const { padding } = useReactCake();
   return (
@@ -33,6 +34,7 @@ const ScaledSvg = ({
           top: `${padding.top}px`,
           left: `${padding.left}px`,
           overflow: overflow,
+          zIndex,
         }}
       >
         {title && <title>{title}</title>}

@@ -55,4 +55,5 @@ export interface LayoutProps {
    */
   labelledBy?: string;
   describedBy?: string;
+  zIndex?: number;
 }

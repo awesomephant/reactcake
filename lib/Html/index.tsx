@@ -6,7 +6,14 @@ interface HtmlProps extends LayoutProps {
   children?: ReactNode;
 }
 
-const Html = ({ overflow = "visible", label, labelledBy, describedBy, children }: HtmlProps) => {
+const Html = ({
+  overflow = "visible",
+  zIndex,
+  label,
+  labelledBy,
+  describedBy,
+  children,
+}: HtmlProps) => {
   const { padding } = useReactCake();
 
   return (
@@ -22,6 +29,7 @@ const Html = ({ overflow = "visible", label, labelledBy, describedBy, children }
         right: `${padding.right}px`,
         bottom: `${padding.bottom}px`,
         overflow,
+        zIndex,
       }}
     >
       {children}
