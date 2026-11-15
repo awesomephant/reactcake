@@ -10,6 +10,8 @@ import ColumnChart from "../examples/ColumnChart.tsx"
 
 const typedoc = await getCollection('typedoc');
 
+const components = ["Reactcake", "Html", "Svg", "ScaledSvg"]
+
 ---
 
 <Base>
@@ -38,7 +40,7 @@ const typedoc = await getCollection('typedoc');
 <section class="docs">
   <h2>Docs</h2>
   <h3>Components</h3>
-  {typedoc.filter(d => d.data.kind === 64 && !d.data.name.startsWith("use")).map(d => {
+  {typedoc.filter(d => d.data.kind === 64 && !d.data.name.startsWith("use")).sort((a, b) => components.indexOf(a.data.name) - components.indexOf(b.data.name)).map(d => {
     return (
     <>
       <h3><code>{`<`}{d.data.name}{`/>`}</code></h3>

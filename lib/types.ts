@@ -55,5 +55,8 @@ export interface LayoutProps {
    */
   labelledBy?: string;
   describedBy?: string;
+  /**
+   * Sets the CSS z-index property
+   */
   zIndex?: number;
 }

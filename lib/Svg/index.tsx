@@ -3,6 +3,9 @@ import { useReactCake } from "../ReactCake";
 import { LayoutProps } from "../types";
 
 interface SvgProps extends LayoutProps {
+  /**
+   * Sets the contents of the <title> tag
+   */
   title?: string;
   children?: ReactNode;
 }
