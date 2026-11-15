@@ -26,7 +26,7 @@
 							"fileName": "Html/index.tsx",
 							"line": 6,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/Html/index.tsx#L6"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/Html/index.tsx#L6"
 						}
 					],
 					"type": {
@@ -55,7 +55,7 @@
 							"fileName": "types.ts",
 							"line": 57,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L57"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L57"
 						}
 					],
 					"type": {
@@ -82,7 +82,7 @@
 							"fileName": "types.ts",
 							"line": 52,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L52"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L52"
 						}
 					],
 					"type": {
@@ -117,7 +117,7 @@
 							"fileName": "types.ts",
 							"line": 56,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L56"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L56"
 						}
 					],
 					"type": {
@@ -152,7 +152,7 @@
 							"fileName": "types.ts",
 							"line": 51,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L51"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L51"
 						}
 					],
 					"type": {
@@ -192,7 +192,7 @@
 					"fileName": "Html/index.tsx",
 					"line": 5,
 					"character": 10,
-					"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/Html/index.tsx#L5"
+					"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/Html/index.tsx#L5"
 				}
 			],
 			"extendedTypes": [
@@ -228,7 +228,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 34,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L34"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L34"
 						}
 					],
 					"type": {
@@ -254,14 +254,14 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 12,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L12"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L12"
 						}
 					],
 					"type": {
 						"type": "array",
 						"elementType": {
 							"type": "intrinsic",
-							"name": "unknown"
+							"name": "object"
 						}
 					}
 				},
@@ -278,14 +278,14 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 20,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L20"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L20"
 						}
 					],
 					"type": {
 						"type": "array",
 						"elementType": {
 							"type": "intrinsic",
-							"name": "unknown"
+							"name": "object"
 						}
 					}
 				},
@@ -302,7 +302,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 21,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L21"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L21"
 						}
 					],
 					"type": {
@@ -329,7 +329,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 33,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L33"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L33"
 						}
 					],
 					"type": {
@@ -350,7 +350,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 32,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L32"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L32"
 						}
 					],
 					"type": {
@@ -386,7 +386,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 16,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L16"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L16"
 						}
 					],
 					"type": {
@@ -413,7 +413,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 17,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L17"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L17"
 						}
 					],
 					"type": {
@@ -440,7 +440,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 25,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L25"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L25"
 						}
 					],
 					"type": {
@@ -467,7 +467,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 24,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L24"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L24"
 						}
 					],
 					"type": {
@@ -494,7 +494,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 23,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L23"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L23"
 						}
 					],
 					"type": {
@@ -521,7 +521,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 22,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L22"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L22"
 						}
 					],
 					"type": {
@@ -548,7 +548,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 18,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L18"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L18"
 						}
 					],
 					"type": {
@@ -575,7 +575,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 28,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L28"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L28"
 						}
 					],
 					"type": {
@@ -602,7 +602,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 27,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L27"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L27"
 						}
 					],
 					"type": {
@@ -629,7 +629,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 26,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L26"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L26"
 						}
 					],
 					"type": {
@@ -656,7 +656,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 19,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L19"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L19"
 						}
 					],
 					"type": {
@@ -683,7 +683,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 31,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L31"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L31"
 						}
 					],
 					"type": {
@@ -710,7 +710,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 30,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L30"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L30"
 						}
 					],
 					"type": {
@@ -737,7 +737,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 29,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L29"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L29"
 						}
 					],
 					"type": {
@@ -784,7 +784,7 @@
 					"fileName": "ReactCake/index.tsx",
 					"line": 11,
 					"character": 10,
-					"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L11"
+					"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L11"
 				}
 			]
 		},
@@ -808,7 +808,7 @@
 							"fileName": "ScaledSvg/index.tsx",
 							"line": 7,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ScaledSvg/index.tsx#L7"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ScaledSvg/index.tsx#L7"
 						}
 					],
 					"type": {
@@ -837,7 +837,7 @@
 							"fileName": "types.ts",
 							"line": 57,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L57"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L57"
 						}
 					],
 					"type": {
@@ -864,7 +864,7 @@
 							"fileName": "types.ts",
 							"line": 52,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L52"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L52"
 						}
 					],
 					"type": {
@@ -899,7 +899,7 @@
 							"fileName": "types.ts",
 							"line": 56,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L56"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L56"
 						}
 					],
 					"type": {
@@ -934,7 +934,7 @@
 							"fileName": "types.ts",
 							"line": 51,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L51"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L51"
 						}
 					],
 					"type": {
@@ -969,7 +969,7 @@
 							"fileName": "ScaledSvg/index.tsx",
 							"line": 6,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ScaledSvg/index.tsx#L6"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ScaledSvg/index.tsx#L6"
 						}
 					],
 					"type": {
@@ -996,7 +996,7 @@
 					"fileName": "ScaledSvg/index.tsx",
 					"line": 5,
 					"character": 10,
-					"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ScaledSvg/index.tsx#L5"
+					"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ScaledSvg/index.tsx#L5"
 				}
 			],
 			"extendedTypes": [
@@ -1032,7 +1032,7 @@
 							"fileName": "Svg/index.tsx",
 							"line": 7,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/Svg/index.tsx#L7"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/Svg/index.tsx#L7"
 						}
 					],
 					"type": {
@@ -1061,7 +1061,7 @@
 							"fileName": "types.ts",
 							"line": 57,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L57"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L57"
 						}
 					],
 					"type": {
@@ -1088,7 +1088,7 @@
 							"fileName": "types.ts",
 							"line": 52,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L52"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L52"
 						}
 					],
 					"type": {
@@ -1123,7 +1123,7 @@
 							"fileName": "types.ts",
 							"line": 56,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L56"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L56"
 						}
 					],
 					"type": {
@@ -1158,7 +1158,7 @@
 							"fileName": "types.ts",
 							"line": 51,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/types.ts#L51"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/types.ts#L51"
 						}
 					],
 					"type": {
@@ -1193,7 +1193,7 @@
 							"fileName": "Svg/index.tsx",
 							"line": 6,
 							"character": 2,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/Svg/index.tsx#L6"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/Svg/index.tsx#L6"
 						}
 					],
 					"type": {
@@ -1220,7 +1220,7 @@
 					"fileName": "Svg/index.tsx",
 					"line": 5,
 					"character": 10,
-					"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/Svg/index.tsx#L5"
+					"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/Svg/index.tsx#L5"
 				}
 			],
 			"extendedTypes": [
@@ -1247,7 +1247,7 @@
 					"fileName": "Html/index.tsx",
 					"line": 9,
 					"character": 6,
-					"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/Html/index.tsx#L9"
+					"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/Html/index.tsx#L9"
 				}
 			],
 			"signatures": [
@@ -1262,7 +1262,7 @@
 							"fileName": "Html/index.tsx",
 							"line": 9,
 							"character": 13,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/Html/index.tsx#L9"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/Html/index.tsx#L9"
 						}
 					],
 					"parameters": [
@@ -1305,7 +1305,7 @@
 					"fileName": "ReactCake/index.tsx",
 					"line": 42,
 					"character": 6,
-					"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L42"
+					"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L42"
 				}
 			],
 			"signatures": [
@@ -1334,7 +1334,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 42,
 							"character": 18,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L42"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L42"
 						}
 					],
 					"parameters": [
@@ -1377,7 +1377,7 @@
 					"fileName": "ScaledSvg/index.tsx",
 					"line": 10,
 					"character": 6,
-					"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ScaledSvg/index.tsx#L10"
+					"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ScaledSvg/index.tsx#L10"
 				}
 			],
 			"signatures": [
@@ -1392,7 +1392,7 @@
 							"fileName": "ScaledSvg/index.tsx",
 							"line": 10,
 							"character": 18,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ScaledSvg/index.tsx#L10"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ScaledSvg/index.tsx#L10"
 						}
 					],
 					"parameters": [
@@ -1435,7 +1435,7 @@
 					"fileName": "Svg/index.tsx",
 					"line": 10,
 					"character": 6,
-					"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/Svg/index.tsx#L10"
+					"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/Svg/index.tsx#L10"
 				}
 			],
 			"signatures": [
@@ -1450,7 +1450,7 @@
 							"fileName": "Svg/index.tsx",
 							"line": 10,
 							"character": 12,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/Svg/index.tsx#L10"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/Svg/index.tsx#L10"
 						}
 					],
 					"parameters": [
@@ -1493,7 +1493,7 @@
 					"fileName": "ReactCake/index.tsx",
 					"line": 137,
 					"character": 9,
-					"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L137"
+					"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L137"
 				}
 			],
 			"signatures": [
@@ -1508,7 +1508,7 @@
 							"fileName": "ReactCake/index.tsx",
 							"line": 137,
 							"character": 9,
-							"url": "https://github.com/awesomephant/reactcake/blob/91e948aeb539a452ccc3e6ba874a87f2b2cc1b0a/lib/ReactCake/index.tsx#L137"
+							"url": "https://github.com/awesomephant/reactcake/blob/98181b74d69e30523c1ea2ddf2c80dac98d9fef0/lib/ReactCake/index.tsx#L137"
 						}
 					],
 					"type": {

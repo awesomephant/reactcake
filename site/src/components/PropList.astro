@@ -15,11 +15,10 @@ const expanded = data[0].parameters ? data[0].parameters.map(d => {
 
 ---
 
-<!-- {JSON.stringify(data)} -->
 <ul>
   {expanded.map(d =>
   <>
-    <li><span>{d?.name}{!d?.flags.isOptional && <strong class="required">required</strong>}</span><span><code>{d?.type.type  === "union"? `${d.type.types.map(t => `"${t.value}"`).join(" | ")}` : d?.type?.name}</code></span>{d.comment && <span>{d.comment.summary[0].text}</span>}</li>
+    <li><span>{d?.name}{!d?.flags.isOptional && <strong class="required">required</strong>}</span><span><code>{d?.type.type  === "union"? `${d.type.types.map(t => `"${t.value}"`).join(" | ")}` : d?.type.type ==="array"?<code>{d.type.elementType.name}[]</code>  : d?.type?.name}</code></span>{d.comment && <span>{d.comment.summary[0].text}</span>}</li>
   </>
   )}
 </ul>
