@@ -1,26 +1,60 @@
 ---
 import { getCollection } from "astro:content";
+import TsdComment from "./TSDComment.astro";
 
-const {data} = Astro.props;
-const typedoc = await getCollection('typedoc');
+const { data } = Astro.props;
+const typedoc = await getCollection("typedoc");
 
 const expandReferenceType = (name: string, data) => {
-  const ref = data.find(d => d.data.name === name)
+  const ref = data.find((d) => d.data.name === name);
   return ref ? ref.data.children : null;
-}
+};
 
-const expanded = data[0].parameters ? data[0].parameters.map(d => {
-  return d.type.type === "reference"? expandReferenceType(d.type.name, typedoc): d.type
-}).flat(): []
-
+const expanded = data[0].parameters
+  ? data[0].parameters
+      .map((d) => {
+        return d.type.type === "reference"
+          ? expandReferenceType(d.type.name, typedoc)
+          : d.type;
+      })
+      .flat()
+  : [];
 ---
 
 <ul>
-  {expanded.map(d =>
-  <>
-    <li><span>{d?.name}{!d?.flags.isOptional && <strong class="required">required</strong>}</span><span><code>{d?.type.type  === "union"? `${d.type.types.map(t => `"${t.value}"`).join(" | ")}` : d?.type.type ==="array"?<code>{d.type.elementType.name}[]</code>  : d?.type?.name}</code></span>{d.comment && <span>{d.comment.summary[0].text}</span>}</li>
-  </>
-  )}
+  {expanded.map((d) => (
+    <>
+      <li>
+        <span>
+          {d?.name}
+          {!d?.flags.isOptional && <strong class="required">required</strong>}
+        </span>
+        <span>
+          <code class="value">
+            {d?.type.type === "union" ? (
+              `${d.type.types.map((t) => `"${t.value}"`).join(" | ")}`
+            ) : d?.type.type === "array" ? (
+              <>{d.type.elementType.name}[]</>
+            ) : d?.type.type === "reflection" ? (
+              <pre>{JSON.stringify(
+                  Object.fromEntries(
+                    d.type.declaration.children.map((c) => [
+                      c.name,
+                      c.type.name,
+                    ]),
+                  ),
+                  null,
+                  "  ",
+                ).replaceAll('"', "")}</pre>
+            ) : (
+              <>{d?.type?.name}</>
+            )}
+          </code>
+        </span>
+        {d.comment && <TsdComment comment={d.comment} />}
+      </li>
+    </>
+  ))}
 </ul>
 
 <style lang="scss">
@@ -36,20 +70,28 @@ const expanded = data[0].parameters ? data[0].parameters.map(d => {
   li {
     display: grid;
     grid-template-columns: subgrid;
-    grid-column: 1 / 4;
     border-bottom: 1px dotted currentColor;
+    grid-column: 1 / 4;
+    align-items: baseline;
     &:last-child {
       border-bottom: 0;
     }
   }
   .required {
-    margin-left: .5ch;
+    margin-left: 0.5ch;
     background: #f2d9d9;
     font-family: monospace;
-    padding: .1em .3em;
+    padding: 0.1em 0.3em;
     padding-bottom: 0;
-    font-size: .9em;
+    font-size: 0.9em;
     font-weight: normal;
     text-transform: uppercase;
+  }
+
+  .value {
+    display: block;
+    hyphens: none;
+    max-width: 32ch;
+    overflow-wrap: break-word;
   }
 </style>

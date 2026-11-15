@@ -1,18 +1,16 @@
 .astro-code {
-    --astro-code-background: white;
-    --astro-code-token-comment: #666;
-    border: 1px solid currentColor;
-	  margin: 1em 0;
-		margin-top: .5em;
-		padding: .5em;
-		font-size: 12px;
-		line-height: 1.1;
-		font-family: monospace;
-		&:last-child {
-		  margin-bottom: 0;
-		}
-	}
-
+  --astro-code-background: white;
+  --astro-code-token-comment: #666;
+  font-family: var(--font-areal-mono);
+  border: 1px solid currentColor;
+  margin: 1em 0;
+  margin-top: 0.5em;
+  padding: 0.5em;
+  line-height: 0.95;
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
 
 pre.astro-code .indent {
   display: inline-block;
@@ -26,15 +24,9 @@ pre.astro-code .indent:empty {
 }
 
 pre.astro-code .indent::before {
-  content: '';
+  content: "";
   position: absolute;
   opacity: 0.5;
   width: 1px;
   height: 100%;
-}
-
-pre.astro-code .line-number {
-  user-select: none;
-  color: rgba(black, .5);
-  margin-right: 3ch;
 }

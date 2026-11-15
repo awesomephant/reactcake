@@ -9,13 +9,6 @@ export type DomainLike =
   | ((domain: Array<any>) => Array<any>)
   | undefined;
 
-export type Padding = {
-  top?: number;
-  left?: number;
-  right?: number;
-  bottom?: number;
-};
-
 export interface ScaleLike<T = DatumValue> {
   (value: unknown): number;
   domain: (domain: DomainLike) => ScaleLike<T>;
@@ -41,22 +34,39 @@ export interface ContextValue {
   xGet?: (d: unknown) => number;
   yGet?: (d: unknown) => number;
   zGet?: (d: unknown) => number | string;
-  padding: Padding;
+  padding: {
+    top?: number;
+    left?: number;
+    right?: number;
+    bottom?: number;
+  };
 }
 
 export interface LayoutProps {
   /**
-   * Sets the CSS overflow property
+   * Sets the CSS `overflow` property.
+   * @defaultValue "visible"
    */
   overflow?: "hidden" | "visible";
+  /**
+   * Sets the `aria-label` attribute
+   */
   label?: string;
   /**
-   * Sets the aria-labelledby attribute
+   * Sets the `aria-labelledby` attribute
    */
   labelledBy?: string;
+  /**
+   * Sets the `aria-describedby` attribute
+   */
   describedBy?: string;
   /**
-   * Sets the CSS z-index property
+   * Sets the CSS `z-index` property
    */
   zIndex?: number;
+  /**
+   * Sets the CSS `pointer-events` property.
+   * @defaultValue true
+   */
+  pointerEvents?: boolean;
 }

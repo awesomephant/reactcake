@@ -1,0 +1,32 @@
+---
+const { comment } = Astro.props;
+
+const defaultValue = comment.blockTags?.find((c) => c.tag === "@defaultValue");
+---
+
+<span>
+  {comment.summary.map((part) =>
+    part.kind === "text" ? (
+      <>{part.text}</>
+    ) : part.kind === "code" ? (
+      <code>{part.text.replaceAll("`", "")}</code>
+    ) : part.tag === "@link" ? (
+      <a href={part.target}>{part.text}</a>
+    ) : (
+      <></>
+    ),
+  )}
+  {defaultValue && (
+    <>
+      {" "}
+      Defaults to{" "}
+      <code>
+        {defaultValue.content[0].text
+          .replaceAll("```", "")
+          .replace("ts", "")
+          .trim()}
+      </code>
+      .
+    </>
+  )}
+</span>

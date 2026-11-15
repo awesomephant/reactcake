@@ -2,7 +2,7 @@ import { createContext, useContext, type CSSProperties, type ReactNode } from "r
 import { extent } from "d3-array";
 
 import { useDimensions } from "../hooks/useDimensions";
-import type { Padding, ScaleLike, ContextValue, DomainLike, Accessor } from "../types";
+import type { ScaleLike, ContextValue, DomainLike, Accessor } from "../types";
 
 const ReactCakeContext = createContext<ContextValue>(null);
 
@@ -11,17 +11,27 @@ type RangeLike = [number, number];
 interface ReactCakeProps {
   data: object[];
   /**
-   * x accs comment
+   * The key in each row of data that corresponds to the x-field
    */
   x?: Accessor;
   x2?: Accessor;
   y?: Accessor;
   z?: Accessor;
   flatData?: object[];
-  padding?: Padding;
+  /**
+   * Sets the chart area padding in pixels following the {@link https://gist.github.com/mbostock/3019563 | D3 margin convention}. All values are optional.
+   */
+  padding?: {
+    top?: number;
+    left?: number;
+    right?: number;
+    bottom?: number;
+  };
   xScale?: ScaleLike;
   xRange?: RangeLike;
+  x2Range?: RangeLike;
   xDomain?: DomainLike;
+  x2Domain?: DomainLike;
   x2Scale?: ScaleLike;
   yScale?: ScaleLike;
   yRange?: RangeLike;
@@ -29,15 +39,19 @@ interface ReactCakeProps {
   zScale?: ScaleLike;
   zRange?: RangeLike;
   zDomain?: DomainLike;
+  /**
+   * CSS property/value pairs applied to the container element.
+   */
   style?: CSSProperties;
+  /**
+   * Sets ranges to `[0, 100]` for SSR
+   */
   percentRange?: boolean;
   children?: ReactNode;
 }
 
 /**
- * This is a comment
- * @param param0
- * @returns
+ * Top-level container element for your chart.
  */
 const ReactCake = ({
   data = [],
@@ -88,10 +102,10 @@ const ReactCake = ({
     ? Array.from(new Set(data.map((d) => _z(d))))
     : extent(flatData || data, _z);
 
-  const _xScale = xScale?.range([0, width]).domain(xDomain || extentX);
+  const _xScale = xScale?.range(xRange || [0, width]).domain(xDomain || extentX);
 
   const _yScale = yScale
-    ?.range([0, height])
+    ?.range(yRange || [0, height])
     .domain([
       yDomain[0] !== null ? yDomain[0] : extentY[0],
       yDomain[1] !== null ? yDomain[1] : extentY[1],

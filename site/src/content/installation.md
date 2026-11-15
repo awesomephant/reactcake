@@ -8,15 +8,15 @@ npm install --save @awesomephant/reactcake
 
 ```tsx
 import { ReactCake, Html, Svg } from "@awesomephant/reactcake";
-import { scaleLinear, scaleBand } from "d3-scale"
+import { scaleLinear, scaleBand } from "d3-scale";
 
 // Chart components live in your project
 import { xScale, yScale, Bars } from "./lib";
 
 const data = [
-  {year: 2024, value: 32},
-  {year: 2025, value: 15},
-  {year: 2026, value: 52}
+  { year: 2024, value: 32 },
+  { year: 2025, value: 15 },
+  { year: 2026, value: 52 },
 ];
 
 // Use any d3 scale
@@ -31,7 +31,7 @@ return (
       <AxisY />
     </Html>
     <Svg>
-      <Bars/>
+      <Bars />
     </Svg>
   </ReactCake>
 );

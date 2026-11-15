@@ -1,98 +1,109 @@
 ---
 import { Font } from "astro:assets";
-import "./code.scss"
+import "./code.scss";
 ---
 
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
-		<title>ReactCake</title>
-		<Font cssVariable="--font-areal" />
-	</head>
-	<body>
-		<slot />
-	</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>ReactCake</title>
+    <Font cssVariable="--font-areal" />
+    <Font cssVariable="--font-areal-mono" />
+  </head>
+  <body>
+    <slot />
+  </body>
 </html>
 
 <style is:global>
   * {
     box-sizing: border-box;
+    font-size: inherit;
     margin: 0;
     padding: 0;
-    font-size: inherit;
   }
 
-	body {
-		margin: 0;
-		width: 100%;
-		padding: .5rem;
-		font-family: var(--font-areal), sans-serif;
-		--blue-70: hsl(20, 80%, 20%);
-		--blue-50: hsl(20, 80%, 26%);
-		--blue-30: hsl(20, 80%, 76%);
-		--blue-20: hsl(20, 80%, 92%);
-		--blue-10: hsl(20, 80%, 97%);
-		--ms--1: .8rem
-		padding: 1rem;
-		background: #d8d2f6;
-		line-height: 1.25;
-		color: var(--blue-50);
-	}
+  body {
+    margin: 0;
+    width: 100%;
+    padding: 0.5rem;
+    font-family: var(--font-areal), sans-serif;
+    --blue-70: hsl(20, 80%, 20%);
+    --blue-50: hsl(20, 80%, 26%);
+    --blue-30: hsl(20, 80%, 76%);
+    --blue-20: hsl(20, 80%, 92%);
+    --blue-10: hsl(20, 80%, 97%);
+    --ms--1: 0.8rem padding: 1rem;
+    background: #d8d2f6;
+    line-height: 1.25;
+    color: var(--blue-50);
+  }
 
-	a, a:visited {
-	  color: var(--blue-50);
-		background: #f0f0f0;
-		text-decoration: none;
-		border-bottom: 1px dotted currentColor;
-	}
+  a,
+  a:visited {
+    color: var(--blue-50);
+    background: #f0f0f0;
+    text-decoration: none;
+    border-bottom: 1px dotted currentColor;
+  }
 
+  code {
+    font-family: var(--font-areal-mono);
+    font-size: 0.825rem;
+  }
 
-	p, li {
-	  letter-spacing: .002em;
-	}
+  p,
+  li {
+    letter-spacing: 0.002em;
+  }
 
-	h1 {
-	  font-weight: 900;
-		font-size: 2.75em;
-		transform: scaleX(.8);
-		transform-origin: left;
-	}
+  h1 {
+    font-weight: 900;
+    font-size: 2.75em;
+    transform: scaleX(0.8);
+    transform-origin: left;
+  }
 
-	h2 {
-		transform: scaleX(.8);
-		transform-origin: left;
-		font-size: 1.75rem;
-	  margin-top: 1rem;
-	  margin-bottom: .25rem;
-		&:first-child {
-			margin-top: 0;
-		}
-	}
-	h3 {
-	  margin-bottom: 0.1rem;
-		font-weight: 600;
-		font-size: 1.2em;
-	}
-	h4 {
-		font-weight: 400;
-		font-size: 1rem;
-		opacity: .7;
-	  margin-bottom: 0.1rem;
-	}
+  h2 {
+    transform: scaleX(0.8) skew(-10deg);
+    transform-origin: left;
+    font-size: 1.85rem;
+    margin-top: 1rem;
+    margin-bottom: 0.25rem;
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+  h3 {
+    margin-bottom: 0.1rem;
+    font-weight: 600;
+    font-size: 1.2em;
+  }
+  h4 {
+    font-weight: 400;
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+    code {
+      font-size: 0.85em;
+      font-weight: 800;
+    }
+  }
 
-	p, ul, ol {
-	  margin-bottom: .75em;
-		&:last-child {
-			margin-bottom: 0;
-		}
-	}
+  p,
+  ul,
+  ol {
+    margin-bottom: 0.75em;
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
 
-	ul, ol {
-	  margin-left: 1em;
-	}
-
+  ul,
+  ol {
+    margin-left: 1em;
+  }
 </style>

@@ -3,6 +3,10 @@ import { useReactCake } from "../ReactCake";
 import { LayoutProps } from "../types";
 
 interface HtmlProps extends LayoutProps {
+  /**
+   * Sets the HTML `role` attribute
+   */
+  role?: string;
   children?: ReactNode;
 }
 
@@ -13,15 +17,17 @@ const Html = ({
   labelledBy,
   describedBy,
   children,
+  role = "figure",
 }: HtmlProps) => {
   const { padding } = useReactCake();
 
   return (
     <div
       className="reactcake-html"
-      aria-label={labelledBy}
+      aria-label={label}
+      aria-labelledby={labelledBy}
       aria-describedby={describedBy}
-      role={label ? "figure" : "none"}
+      role={role}
       style={{
         position: "absolute",
         top: `${padding.top}px`,
