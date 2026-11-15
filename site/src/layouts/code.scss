@@ -1,12 +1,16 @@
 .astro-code {
-    --astro-code-background: hsl(51, 62.5%, 93.7%);
+    --astro-code-background: white;
     --astro-code-token-comment: #666;
+    border: 1px solid currentColor;
 	  margin: 1em 0;
 		margin-top: .5em;
 		padding: .5em;
 		font-size: 12px;
-		line-height: 1.25;
+		line-height: 1.1;
 		font-family: monospace;
+		&:last-child {
+		  margin-bottom: 0;
+		}
 	}
 
 
@@ -27,11 +31,10 @@ pre.astro-code .indent::before {
   opacity: 0.5;
   width: 1px;
   height: 100%;
-  background-color: red;
 }
 
 pre.astro-code .line-number {
   user-select: none;
-  color: #666;
-  margin-right: 2ch;
+  color: rgba(black, .5);
+  margin-right: 3ch;
 }

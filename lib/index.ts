@@ -1,6 +1,16 @@
-import Html from "./Html/index.tsx";
-import Svg from "./Svg";
-import ScaledSvg from "./ScaledSvg"
-import { ReactCake , useReactCake} from "./ReactCake";
+import { Html, type HtmlProps } from "./Html/index.tsx";
+import { Svg, type SvgProps } from "./Svg";
+import { ScaledSvg, type ScaledSvgProps } from "./ScaledSvg";
+import { ReactCake, useReactCake, type ReactCakeProps } from "./ReactCake/index.tsx";
 
-export {ReactCake, useReactCake, Html, Svg, ScaledSvg};
+export {
+  Html,
+  ReactCake,
+  useReactCake,
+  Svg,
+  ScaledSvg,
+  type HtmlProps,
+  type ScaledSvgProps,
+  type SvgProps,
+  type ReactCakeProps,
+};

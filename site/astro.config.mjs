@@ -1,5 +1,5 @@
 // @ts-check
-import { defineConfig } from 'astro/config';
+import { defineConfig, fontProviders } from 'astro/config';
 import {transformerRenderIndentGuides, transformerRenderLineNumber} from "@shikijs/transformers"
 
 import mdx from '@astrojs/mdx';
@@ -7,11 +7,22 @@ import mdx from '@astrojs/mdx';
 import react from '@astrojs/react';
 
 export default defineConfig({
+  fonts: [{
+    provider: fontProviders.local(),
+    name: "Areal",
+    cssVariable: "--font-areal",
+    options: {
+      variants: [{
+      weight: "100 900",
+      style: "normal",
+      src:["./src/assets/ABCArealVariable.woff2"]
+}]
+    }
+  }],
   markdown: {
     shikiConfig: {
       theme: 'css-variables',
       defaultColor: false,
-      transformers:[transformerRenderLineNumber(), transformerRenderIndentGuides()]
     },
     syntaxHighlight: {
       type: 'shiki',

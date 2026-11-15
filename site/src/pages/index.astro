@@ -1,0 +1,96 @@
+---
+import { getCollection } from 'astro:content';
+
+import Base from  "../layouts/Base.astro"
+import {Content as Installation} from "../content/installation.md"
+import {Content as Background} from "../content/background.md"
+import Example from "../components/Example.astro"
+import PropList from "../components/PropList.astro"
+import ColumnChart from "../examples/ColumnChart.tsx"
+
+const typedoc = await getCollection('typedoc');
+
+---
+
+<Base>
+
+<article class="home">
+
+<header>
+  <div>
+    <h1>ReactCake</h1>
+    <p>A headless chart framework for React inspired by <a href="https://layercake.graphics/">Layercake</a></p>
+  </div>
+  <Example height="12rem" >
+    <ColumnChart/>
+  </Example>
+</header>
+
+<section class="installation">
+  <h2>Quickstart</h2>
+  <Installation/>
+</section>
+
+<section class="docs">
+  <h2>Docs</h2>
+  <h3>Elements</h3>
+  {typedoc.filter(d => d.data.kind === 64).map(d => {
+    return (
+    <>
+      <h3><code>{`<`}{d.data.name}{`/>`}</code></h3>
+      {d.data.signatures[0].comment && <p>{d.data.signatures[0].comment.summary[0].text}</p>}
+      <PropList data={d.data.signatures}/>
+    </>)
+  })}
+  <h3>Hooks</h3>
+  <h3>Utils</h3>
+
+</section>
+
+<section class="background">
+  <Background/>
+</section>
+</article>
+
+</Base>
+
+<style lang="scss">
+.home {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  hyphens: auto;
+}
+
+header, section {
+  padding: 1rem;
+  border: 1px solid var(--blue-50);
+  background-color: white;
+  margin-bottom: -1px;
+  margin-right: -1px;
+
+}
+header {
+  border-top: 1px solid var(--blue-50);
+  border-left: 1px solid var(--blue-50);
+  grid-column: span 2;
+  display: flex;
+  flex-flow: column;
+  justify-content: space-between;
+}
+
+.installation {
+  border-top: 1px solid var(--blue-50);
+  grid-column: 3 / 8;
+}
+.docs {
+  border-top: 1px solid var(--blue-50);
+  grid-column: 8 / 13;
+  grid-row: span 3;
+}
+
+.background {
+  grid-column: 3 / 8;
+  border-left: 1px solid var(--blue-50);
+}
+
+</style>

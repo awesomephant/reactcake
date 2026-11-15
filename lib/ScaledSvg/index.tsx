@@ -2,7 +2,7 @@ import { type ReactNode } from "react";
 import { useReactCake } from "../ReactCake";
 import { LayoutProps } from "../types";
 
-interface SvgProps extends LayoutProps {
+interface ScaledSvgProps extends LayoutProps {
   title?: string;
   children?: ReactNode;
 }
@@ -14,7 +14,7 @@ const ScaledSvg = ({
   describedBy,
   title,
   overflow = "visible",
-}: SvgProps) => {
+}: ScaledSvgProps) => {
   const { padding } = useReactCake();
   return (
     <>
@@ -42,4 +42,4 @@ const ScaledSvg = ({
   );
 };
 
-export default ScaledSvg;
+export { ScaledSvg, type ScaledSvgProps };

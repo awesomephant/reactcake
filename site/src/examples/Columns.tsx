@@ -18,7 +18,7 @@ export default function Columns() {
             y={100 - valueY}
             width={colWidth}
             height={valueY}
-            stroke="var(--blue-50)"
+            stroke="currentColor"
             fill="none"
           />
         );

@@ -1,7 +1,13 @@
 import { type ReactNode } from "react";
 
-export type DatumValue = number | Date | string;
+export type DatumValue = number | string | Date;
 export type TickFormatter<TValue = DatumValue> = (value: TValue) => ReactNode;
+
+export type DomainLike =
+  | [min: number | null, max: number | null]
+  | Array<string | number | null>
+  | ((domain: Array<any>) => Array<any>)
+  | undefined;
 
 export type Padding = {
   top?: number;
@@ -12,7 +18,7 @@ export type Padding = {
 
 export interface ScaleLike<T = DatumValue> {
   (value: unknown): number;
-  domain: () => T[];
+  domain: (domain: DomainLike) => ScaleLike<T>;
   range: (range: [number, number]) => ScaleLike<T>;
   ticks?: (count?: number) => T[];
   tickFormat?: (count?: number) => TickFormatter<T>;
@@ -20,7 +26,7 @@ export interface ScaleLike<T = DatumValue> {
   invert?: (d: number) => ScaleLike;
 }
 
-type Accessor = (x: DatumValue) => number
+export type Accessor = string | ((d: unknown, i?: number) => unknown);
 
 export interface ContextValue {
   width: number;
@@ -39,8 +45,14 @@ export interface ContextValue {
 }
 
 export interface LayoutProps {
-  overflow?: "hidden" | "visible",
+  /**
+   * Sets the CSS overflow property
+   */
+  overflow?: "hidden" | "visible";
   label?: string;
+  /**
+   * Sets the aria-labelledby attribute
+   */
   labelledBy?: string;
   describedBy?: string;
 }

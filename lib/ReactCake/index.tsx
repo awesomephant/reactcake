@@ -2,26 +2,43 @@ import { createContext, useContext, type CSSProperties, type ReactNode } from "r
 import { extent } from "d3-array";
 
 import { useDimensions } from "../hooks/useDimensions";
-import type { DatumValue, Padding, ScaleLike, ContextValue } from "../types";
+import type { Padding, ScaleLike, ContextValue, DomainLike, Accessor } from "../types";
 
 const ReactCakeContext = createContext<ContextValue>(null);
 
+type RangeLike = [number, number];
+
 interface ReactCakeProps {
-  x?: string | ((d: unknown, i: number) => Datum);
-  x2?: string | ((d: unknown, i: number) => Datum);
-  y?: string | ((d: unknown, i: number) => Datum);
-  data?: unknown[];
+  data: unknown[];
+  /**
+   * x accs comment
+   */
+  x?: Accessor;
+  x2?: Accessor;
+  y?: Accessor;
+  z?: Accessor;
   flatData?: unknown[];
   padding?: Padding;
   xScale?: ScaleLike;
-  yDomain?: [DatumValue | null, DatumValue | null];
+  xRange?: RangeLike;
+  xDomain?: DomainLike;
+  x2Scale?: ScaleLike;
   yScale?: ScaleLike;
+  yRange?: RangeLike;
+  yDomain?: DomainLike;
   zScale?: ScaleLike;
+  zRange?: RangeLike;
+  zDomain?: DomainLike;
   style?: CSSProperties;
   percentRange?: boolean;
   children?: ReactNode;
 }
 
+/**
+ * This is a comment
+ * @param param0
+ * @returns
+ */
 const ReactCake = ({
   data = [],
   flatData,
@@ -50,7 +67,7 @@ const ReactCake = ({
   const _x = typeof x === "string" ? (d) => d[x] : x;
   const _x2 = typeof x2 === "string" ? (d) => d[x2] : x2;
   const _y = typeof y === "string" ? (d) => d[y] : y;
-  const _z = typeof y === "string" ? (d) => d[z] : z;
+  const _z = typeof z === "string" ? (d) => d[z] : z;
 
   const xIsBandscale = xScale && typeof xScale.bandwidth === "function";
   const yIsBandscale = yScale && typeof yScale.bandwidth === "function";
@@ -123,4 +140,4 @@ function useReactCake() {
   return context;
 }
 
-export { ReactCake, useReactCake };
+export { ReactCake, useReactCake, type ReactCakeProps };

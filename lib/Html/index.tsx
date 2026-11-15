@@ -29,4 +29,4 @@ const Html = ({ overflow = "visible", label, labelledBy, describedBy, children }
   );
 };
 
-export default Html;
+export { Html, type HtmlProps };

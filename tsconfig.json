@@ -7,7 +7,7 @@
     "noUncheckedIndexedAccess": true,
     "noImplicitOverride": true,
     "outDir": "dist",
-    "rootDir": "./lib",
+    "rootDir": ".",
     "declaration": true,
     "emitDeclarationOnly": true,
     "allowImportingTsExtensions": true,

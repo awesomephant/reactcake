@@ -6,7 +6,7 @@
 
 .tick {
   position: absolute;
-  border-top: 1px solid var(--blue-50);
+  border-top: 1px solid currentColor;
 }
 
 
@@ -14,20 +14,18 @@
   left: 0;
   right: 0;
   position: absolute;
-  border-top: 1px dotted var(--blue-50);
+  border-top: 1px dotted currentColor;
 }
-
 
 .baseline {
   position: absolute;
-  border-left: 1px solid var(--blue-50);
+  border-left: 1px solid currentColor;
   height: 100%;
 }
 
 .text {
   display: block;
   font-size: var(--ms--1);
-  color: var(--blue-50);
   white-space: nowrap;
   transform: translateY(-50%);
 }

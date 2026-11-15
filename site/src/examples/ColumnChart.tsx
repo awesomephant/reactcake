@@ -7,8 +7,6 @@ import { max } from "d3-array";
 import DebugPadding from "./DebugPadding";
 
 const data = [
-  { year: 2021, value: 18 },
-  { year: 2022, value: 12 },
   { year: 2023, value: 22 },
   { year: 2024, value: 32 },
   { year: 2025, value: 15 },

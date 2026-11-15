@@ -31,4 +31,4 @@ const Svg = ({ children, title, overflow = "hidden" }: SvgProps) => {
   );
 };
 
-export default Svg;
+export { Svg, type SvgProps };

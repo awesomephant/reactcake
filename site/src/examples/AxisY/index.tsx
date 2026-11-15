@@ -11,6 +11,7 @@ interface AxisYProps {
   grid?: boolean;
   showTicks?: boolean;
   snapLabels?: boolean;
+  tickGutter: number;
   tickLength?: number;
 }
 
@@ -23,7 +24,7 @@ const AxisY = ({
   tickGutter = 3,
   format = (d) => String(d),
 }: AxisYProps) => {
-  const { yScale, padding } = useReactCake();
+  const { yScale } = useReactCake();
   const isBandwidth = typeof yScale.bandwidth === "function";
 
   const tickVals = Array.isArray(ticks)

@@ -27,21 +27,30 @@
     "build:ts": "esbuild lib/index.ts --outdir=./dist --bundle",
     "build:min": "esbuild lib/index.ts --outdir=./dist --entry-names=[dir]/[name].min --bundle --minify",
     "build:types": "tsc",
-    "build:lib": "run-p 'build:ts' 'build:min'",
-    "build:demo": "esbuild src/index.ts src/index.html --loader:.html=copy --outdir=./_site --minify"
+    "build:lib": "run-p 'build:ts' 'build:min'"
   },
   "devDependencies": {
-    "esbuild": "^0.28.0",
+    "esbuild": "^0.28.2",
     "npm-run-all": "^4.1.5",
-    "tsx": "^4.21.0",
-    "typescript": "^7.0.2"
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.0"
   },
   "workspaces": [
-    "site",
-    "lib"
+    "lib",
+    "site"
   ],
   "allowScripts": {
     "esbuild@0.28.2": true,
-    "fsevents@2.3.3": true
+    "fsevents@2.3.3": true,
+    "@parcel/watcher@2.6.0": true
+  },
+  "release": {
+    "plugins": [
+      "@semantic-release/commit-analyzer",
+      "@semantic-release/release-notes-generator",
+      "@semantic-release/changelog",
+      "@semantic-release/npm",
+      "@semantic-release/github"
+    ]
   }
 }
