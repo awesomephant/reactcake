@@ -1,14 +1,10 @@
 version: 2
 updates:
-  - package-ecosystem: "npm"
+  - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "monthly"
+      interval: monthly
   - package-ecosystem: "npm"
-    directory: "/site"
-    schedule:
-      interval: "monthly"
-  - package-ecosystem: "npm"
-    directory: "/lib"
+    directory: "/"
     schedule:
       interval: "monthly"
