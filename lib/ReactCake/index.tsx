@@ -19,7 +19,7 @@ interface ReactCakeProps {
   z?: Accessor;
   flatData?: object[];
   /**
-   * Sets the chart area padding in pixels following the {@link https://gist.github.com/mbostock/3019563 | D3 margin convention}. All values are optional.
+   * Sets the chart area padding in pixels following the {@link https://gist.github.com/mbostock/3019563 | D3 margin convention}. All values default to `0`.
    */
   padding?: {
     top?: number;

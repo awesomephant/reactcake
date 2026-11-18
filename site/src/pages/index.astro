@@ -1,12 +1,13 @@
 ---
 import { getCollection } from "astro:content";
-
+import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import { Content as Installation } from "../content/installation.md";
 import { Content as Background } from "../content/background.md";
 import Example from "../components/Example.astro";
 import PropList from "../components/PropList.astro";
 import ColumnChart from "../examples/ColumnChart.tsx";
+import cake from "../assets/cake.png";
 
 const typedoc = await getCollection("typedoc");
 
@@ -17,6 +18,13 @@ const components = ["Reactcake", "Html", "Svg", "ScaledSvg"];
   <article class="home">
     <header>
       <div>
+        <Image
+          class="cake"
+          src={cake}
+          width={300}
+          densities={[1.5, 2]}
+          alt="A description of my image."
+        />
         <h1>ReactCake</h1>
         <p>
           A headless chart framework for React inspired by{" "}
@@ -111,6 +119,15 @@ const components = ["Reactcake", "Html", "Svg", "ScaledSvg"];
     margin-bottom: -1px;
     margin-right: -1px;
   }
+
+  .cake {
+    z-index: 100;
+    width: 80px;
+    height: auto;
+    filter: drop-shadow(1px 1px 1px rgba(black, 0.2));
+    margin-bottom: -0.5rem;
+  }
+
   header {
     border-top: 1px solid var(--blue-50);
     border-left: 1px solid var(--blue-50);
@@ -124,6 +141,7 @@ const components = ["Reactcake", "Html", "Svg", "ScaledSvg"];
     border-top: 1px solid var(--blue-50);
     grid-column: 3 / 8;
   }
+
   .docs {
     border-top: 1px solid var(--blue-50);
     grid-column: 8 / 13;

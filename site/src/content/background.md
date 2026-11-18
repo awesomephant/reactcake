@@ -15,3 +15,4 @@ This project is an attempt to carefully translate the overall approach and devel
 - Rich Harris (2020): _[A new technique for making responsive, JavaScript-free charts](https://dev.to/richharris/a-new-technique-for-making-responsive-javascript-free-charts-gmp)_
 - Michael Keller + contributors: _[Layercake](https://layercake.graphics/)_
 - Rich Harris (2020): _[pancake](https://github.com/Rich-Harris/pancake)_
+- Cake image: <a href="https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg">W.carter</a>, CC0, via Wikimedia Commons

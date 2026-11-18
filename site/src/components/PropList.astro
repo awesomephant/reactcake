@@ -7,7 +7,7 @@ const typedoc = await getCollection("typedoc");
 
 const expandReferenceType = (name: string, data) => {
   const ref = data.find((d) => d.data.name === name);
-  return ref ? ref.data.children : null;
+  return ref ? ref.data.children || ref.data.type : null;
 };
 
 const expanded = data[0].parameters
@@ -19,6 +19,18 @@ const expanded = data[0].parameters
       })
       .flat()
   : [];
+
+let foundRef = true;
+let exp = data[0].parameters ? data[0].parameters : [];
+
+// console.log(exp);
+
+function expandRefs() {}
+
+while (foundRef) {
+  for (let i = 0; i < exp.length; i++) {}
+  foundRef = false;
+}
 ---
 
 <ul>
@@ -31,7 +43,9 @@ const expanded = data[0].parameters
         </span>
         <span>
           <code class="value">
-            {d?.type.type === "union" ? (
+            {d?.type.type === "reference" ? (
+              <>{d.type.name}</>
+            ) : d?.type.type === "union" ? (
               `${d.type.types.map((t) => `"${t.value}"`).join(" | ")}`
             ) : d?.type.type === "array" ? (
               <>{d.type.elementType.name}[]</>
