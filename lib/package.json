@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@types/d3-array": "^3.2.2",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "semantic-release": "^25.0.9",
     "semantic-release-monorepo": "^8.0.2"
