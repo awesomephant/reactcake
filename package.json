@@ -3,22 +3,29 @@
   "version": "0.0.1",
   "description": "A headless chart framework for React inspired by Layercake",
   "keywords": [
-    "react",
+    "d3",
     "layercake",
-    "d3"
+    "react"
   ],
   "homepage": "https://reactcake.maxkohler.com",
   "bugs": {
     "url": "https://github.com/awesomephant/reactcake/issues"
   },
+  "license": "MIT",
+  "author": "Max Köhler",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/awesomephant/reactcake.git"
   },
-  "license": "MIT",
-  "author": "Max Köhler",
+  "workspaces": [
+    "lib",
+    "site"
+  ],
   "type": "module",
   "main": "index.js",
+  "exports": {
+    "default": "./dist/index.js"
+  },
   "scripts": {
     "prepublishOnly": "npm run build:lib",
     "test": "node --import tsx --test",
@@ -35,15 +42,6 @@
     "tsx": "^4.23.15",
     "typescript": "^6.0.0"
   },
-  "workspaces": [
-    "lib",
-    "site"
-  ],
-  "allowScripts": {
-    "esbuild@0.28.2": true,
-    "fsevents@2.3.3": true,
-    "@parcel/watcher@2.6.0": true
-  },
   "release": {
     "plugins": [
       "@semantic-release/commit-analyzer",
@@ -52,5 +50,10 @@
       "@semantic-release/npm",
       "@semantic-release/github"
     ]
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "fsevents@2.3.3": true,
+    "@parcel/watcher@2.6.0": true
   }
 }
