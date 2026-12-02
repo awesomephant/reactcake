@@ -21,6 +21,9 @@
     "lib",
     "site"
   ],
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "main": "index.js",
   "exports": {
