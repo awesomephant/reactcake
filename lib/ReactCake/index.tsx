@@ -102,16 +102,21 @@ const ReactCake = ({
     ? Array.from(new Set(data.map((d) => _z(d))))
     : extent(flatData || data, _z);
 
-  const _xScale = xScale?.range(xRange || [0, width]).domain(xDomain || extentX);
+  const _xDomain = [
+    xDomain[0] !== null ? xDomain[0] : extentX[0],
+    xDomain[1] !== null ? xDomain[1] : extentX[1],
+  ];
+  const _xScale = xScale?.range(xRange || [0, width]).domain(_xDomain);
 
-  const _yScale = yScale
-    ?.range(yRange || [0, height])
-    .domain([
-      yDomain[0] !== null ? yDomain[0] : extentY[0],
-      yDomain[1] !== null ? yDomain[1] : extentY[1],
-    ]);
+  const _yDomain = [
+    yDomain[0] !== null ? yDomain[0] : extentY[0],
+    yDomain[1] !== null ? yDomain[1] : extentY[1],
+  ];
 
-  const _zScale = zScale?.range(zRange).domain(zDomain || extentZ);
+  const _yScale = yScale?.range(yRange || [0, height]).domain(_yDomain);
+
+  const _zDomain = zDomain || extentZ;
+  const _zScale = zScale?.range(zRange).domain(_zDomain);
 
   const context = {
     data: data,
@@ -120,8 +125,11 @@ const ReactCake = ({
     y: _y,
     z: _z,
     xScale: _xScale,
+    xDomain: _xDomain,
     yScale: _yScale,
+    yDomain: _yDomain,
     zScale: _zScale,
+    zDomain: _zDomain,
     xGet: (d: unknown) => _xScale(_x(d)),
     yGet: (d: unknown) => _yScale(_y(d)),
     zGet: (d: unknown) => _zScale(_z(d)),
