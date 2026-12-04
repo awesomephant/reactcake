@@ -22,9 +22,9 @@ const ScaledSvg = ({
   const { padding } = useReactCake();
   return (
     <>
-      <style>{`svg * { vector-effect: non-scaling-stroke;}`}</style>
+      <style>{`.reactcake-scaled-svg * { vector-effect: non-scaling-stroke;}`}</style>
       <svg
-        className="reactcake-svg"
+        className="reactcake-scaled-svg"
         aria-label={labelledBy}
         aria-describedby={describedBy}
         role={label ? "figure" : "none"}
