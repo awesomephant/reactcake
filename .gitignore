@@ -2,3 +2,4 @@ node_modules/
 dist/
 site/src/content/typedoc.json
 docs/
+.DS_Store
