@@ -25,10 +25,11 @@
     "dist"
   ],
   "type": "module",
-  "main": "index.js",
+  "main": "./dist/index.js",
   "exports": {
     "default": "./dist/index.js"
   },
+  "types": "./dist/index.d.ts",
   "scripts": {
     "prepublishOnly": "npm run build:lib",
     "test": "node --import tsx --test",
@@ -37,7 +38,7 @@
     "build:ts": "esbuild lib/index.ts --outdir=./dist --bundle --format=esm",
     "build:min": "esbuild lib/index.ts --outdir=./dist --entry-names=[dir]/[name].min --bundle --format=esm --minify",
     "build:types": "tsc",
-    "build:lib": "run-p 'build:ts' 'build:min'"
+    "build:lib": "run-p 'build:types' 'build:ts' 'build:min'"
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
