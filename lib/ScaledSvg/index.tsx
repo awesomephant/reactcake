@@ -30,8 +30,8 @@ const ScaledSvg = ({
         aria-describedby={describedBy}
         role={label ? "figure" : "none"}
         preserveAspectRatio="none"
-        height={`calc(100% - ${padding.top}px - ${padding.bottom}px`}
-        width={`calc(100% - ${padding.left}px - ${padding.right}px`}
+        height={`calc(100% - ${padding.top}px - ${padding.bottom}px)`}
+        width={`calc(100% - ${padding.left}px - ${padding.right}px)`}
         viewBox="0 0 100 100"
         style={{
           position: "absolute",
