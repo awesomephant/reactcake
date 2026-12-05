@@ -6,8 +6,8 @@ export function useDimensions<T extends HTMLDivElement>() {
   const ref = useRef<T | null>(null);
 
   const [dimensions, setDimensions] = useState<Dimensions>({
-    width: 0,
-    height: 0,
+    width: 100,
+    height: 100,
   });
 
   useEffect(() => {

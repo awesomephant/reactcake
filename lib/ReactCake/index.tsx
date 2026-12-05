@@ -60,9 +60,9 @@ const ReactCake = ({
   x2,
   y,
   z,
-  xDomain,
+  xDomain = [null, null],
   xRange,
-  yDomain,
+  yDomain = [null, null],
   zDomain,
   yRange,
   zRange,
@@ -103,14 +103,14 @@ const ReactCake = ({
     : extent(flatData || data, _z);
 
   const _xDomain = [
-    xDomain[0] !== null ? xDomain[0] : extentX[0],
-    xDomain[1] !== null ? xDomain[1] : extentX[1],
+    xDomain[0] && xDomain[0] !== null ? xDomain[0] : extentX[0],
+    xDomain[1] && xDomain[1] !== null ? xDomain[1] : extentX[1],
   ];
   const _xScale = xScale?.range(xRange || [0, width]).domain(_xDomain);
 
   const _yDomain = [
-    yDomain[0] !== null ? yDomain[0] : extentY[0],
-    yDomain[1] !== null ? yDomain[1] : extentY[1],
+    yDomain[0] && yDomain[0] !== null ? yDomain[0] : extentY[0],
+    yDomain[1] && yDomain[1] !== null ? yDomain[1] : extentY[1],
   ];
 
   const _yScale = yScale?.range(yRange || [0, height]).domain(_yDomain);
