@@ -38,7 +38,8 @@
     "build:ts": "esbuild lib/index.ts --outdir=./dist --bundle --format=esm",
     "build:min": "esbuild lib/index.ts --outdir=./dist --entry-names=[dir]/[name].min --bundle --format=esm --minify",
     "build:types": "tsc",
-    "build:lib": "run-p 'build:types' 'build:ts' 'build:min'"
+    "build:lib": "run-p 'build:types' 'build:ts' 'build:min'",
+    "build:site": "npm run build --workspace site"
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
