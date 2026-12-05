@@ -2,10 +2,11 @@
   "compilerOptions": {
     "strict": false,
     "target": "ESNext",
-    "module": "Preserve",
+    "module": "esnext",
     "moduleResolution": "bundler",
     "noUncheckedIndexedAccess": true,
     "noImplicitOverride": true,
+    "esModuleInterop": true,
     "outDir": "dist",
     "rootDir": ".",
     "declaration": true,

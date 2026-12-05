@@ -20,6 +20,7 @@ export function useDimensions<T extends HTMLDivElement>() {
     });
 
     observer.observe(element);
+
     return () => observer.disconnect();
   }, []);
 

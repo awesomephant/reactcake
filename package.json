@@ -26,16 +26,16 @@
   ],
   "type": "module",
   "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "exports": {
     "default": "./dist/index.js"
   },
-  "types": "./dist/index.d.ts",
   "scripts": {
     "prepublishOnly": "npm run build:lib",
     "test": "node --import tsx --test",
     "test:watch": "node --import tsx --test --watch",
     "test:update-snapshots": "node --import tsx --test --test-update-snapshots",
-    "build:ts": "esbuild lib/index.ts --outdir=./dist --bundle --format=esm",
+    "build:ts": "esbuild lib/index.ts --outdir=./dist --bundle --format=esm --sourcemap --external:react --external:react-dom",
     "build:min": "esbuild lib/index.ts --outdir=./dist --entry-names=[dir]/[name].min --bundle --format=esm --minify",
     "build:types": "tsc",
     "build:lib": "run-p 'build:types' 'build:ts' 'build:min'",
