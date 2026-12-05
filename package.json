@@ -1,7 +1,7 @@
 {
   "name": "@awesomephant/reactcake",
   "version": "0.0.1",
-  "description": "A headless chart framework for React inspired by Layercake",
+  "description": "A headless chart framework for React",
   "keywords": [
     "d3",
     "layercake",
@@ -25,19 +25,21 @@
     "dist"
   ],
   "type": "module",
-  "main": "index.js",
+  "main": "./dist/index.js",
   "exports": {
     "default": "./dist/index.js"
   },
+  "types": "./dist/index.d.ts",
   "scripts": {
     "prepublishOnly": "npm run build:lib",
     "test": "node --import tsx --test",
     "test:watch": "node --import tsx --test --watch",
     "test:update-snapshots": "node --import tsx --test --test-update-snapshots",
-    "build:ts": "esbuild lib/index.ts --outdir=./dist --bundle",
-    "build:min": "esbuild lib/index.ts --outdir=./dist --entry-names=[dir]/[name].min --bundle --minify",
+    "build:ts": "esbuild lib/index.ts --outdir=./dist --bundle --format=esm",
+    "build:min": "esbuild lib/index.ts --outdir=./dist --entry-names=[dir]/[name].min --bundle --format=esm --minify",
     "build:types": "tsc",
-    "build:lib": "run-p 'build:ts' 'build:min'"
+    "build:lib": "run-p 'build:types' 'build:ts' 'build:min'",
+    "build:site": "npm run build --workspace site"
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
@@ -50,8 +52,7 @@
       "@semantic-release/commit-analyzer",
       "@semantic-release/release-notes-generator",
       "@semantic-release/changelog",
-      "@semantic-release/npm",
-      "@semantic-release/github"
+      "@semantic-release/npm"
     ]
   },
   "allowScripts": {

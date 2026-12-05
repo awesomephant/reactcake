@@ -3,11 +3,6 @@
   "dependencies": {
     "d3-array": "^3.2.5"
   },
-  "release": {
-    "branches": [
-      "main"
-    ]
-  },
   "devDependencies": {
     "@types/d3-array": "^3.2.2",
     "@types/react": "^19.3.3",
