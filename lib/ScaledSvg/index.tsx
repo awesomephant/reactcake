@@ -20,6 +20,7 @@ const ScaledSvg = ({
   zIndex,
 }: ScaledSvgProps) => {
   const { padding } = useReactCake();
+
   return (
     <>
       <style>{`.reactcake-scaled-svg * { vector-effect: non-scaling-stroke;}`}</style>
@@ -30,8 +31,6 @@ const ScaledSvg = ({
         aria-describedby={describedBy}
         role={label ? "figure" : "none"}
         preserveAspectRatio="none"
-        height={`calc(100% - ${padding.top}px - ${padding.bottom}px)`}
-        width={`calc(100% - ${padding.left}px - ${padding.right}px)`}
         viewBox="0 0 100 100"
         style={{
           position: "absolute",
@@ -39,6 +38,8 @@ const ScaledSvg = ({
           left: `${padding.left}px`,
           overflow: overflow,
           zIndex,
+          width: `calc(100% - ${padding.left}px - ${padding.right}px)`,
+          height: `calc(100% - ${padding.top}px - ${padding.bottom}px)`,
         }}
       >
         {title && <title>{title}</title>}

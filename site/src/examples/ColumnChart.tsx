@@ -30,8 +30,8 @@ export default function ColumnChart() {
     >
       <Html overflow="visible">
         <DebugPadding />
-        <AxisX grid ticks />
-        <AxisY grid ticks={3} />
+        <AxisX grid />
+        <AxisY grid ticks={3} tickGutter={0} />
       </Html>
       <ScaledSvg overflow="hidden">
         <Columns />

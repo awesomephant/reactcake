@@ -1,8 +1,7 @@
 import { useReactCake } from "../../../lib";
 
 export default function Columns() {
-  const { data, x, xGet, yGet, xScale } = useReactCake();
-
+  const { data, x, xGet, yGet, xScale, xDomain } = useReactCake();
   return (
     <g className="column-group">
       {data?.map((d) => {
