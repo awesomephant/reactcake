@@ -69,4 +69,8 @@ export interface LayoutProps {
    * @defaultValue true
    */
   pointerEvents?: boolean;
+  /**
+   * Adds an optional CSS class to the container
+   */
+  className?: string;
 }

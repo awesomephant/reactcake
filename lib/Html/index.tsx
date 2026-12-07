@@ -18,12 +18,13 @@ const Html = ({
   describedBy,
   children,
   role = "figure",
+  className = "",
 }: HtmlProps) => {
   const { padding } = useReactCake();
 
   return (
     <div
-      className="reactcake-html"
+      className={["reactcake-html", className].join(" ")}
       aria-label={label}
       aria-labelledby={labelledBy}
       aria-describedby={describedBy}

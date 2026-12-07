@@ -18,6 +18,7 @@ const ScaledSvg = ({
   title,
   overflow = "visible",
   zIndex,
+  className = "",
 }: ScaledSvgProps) => {
   const { padding } = useReactCake();
 
@@ -25,7 +26,7 @@ const ScaledSvg = ({
     <>
       <style>{`.reactcake-scaled-svg * { vector-effect: non-scaling-stroke;}`}</style>
       <svg
-        className="reactcake-scaled-svg"
+        className={["reactcake-scaled-svg", className].join(" ")}
         aria-label={label}
         aria-labelledby={labelledBy}
         aria-describedby={describedBy}

@@ -10,11 +10,11 @@ interface SvgProps extends LayoutProps {
   children?: ReactNode;
 }
 
-const Svg = ({ children, title, overflow = "hidden", zIndex }: SvgProps) => {
+const Svg = ({ children, title, overflow = "hidden", className = "", zIndex }: SvgProps) => {
   const { padding } = useReactCake();
   return (
     <svg
-      className="reactcake-svg"
+      className={["reactcake-svg", className].join(" ")}
       preserveAspectRatio="none"
       height="100%"
       width="100%"
